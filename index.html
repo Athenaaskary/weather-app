@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>هوای شهر من</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <main class="page">
+    <header class="heading"><h1>هوای شهر من</h1><p>وضعیت فعلی هوا و پیش‌بینی هفت روز آینده</p></header>
+    <form id="search-form" class="search" novalidate>
+      <input id="city-input" type="text" placeholder="نام شهر، مثلاً تبریز" aria-label="نام شهر" autocomplete="off">
+      <button id="search-btn" type="submit">جستجو</button>
+      <button id="unit-btn" dir="ltr" type="button" aria-label="تغییر یکای دما">°F</button>
+    </form>
+    <p id="message" class="message" role="status" aria-live="polite" hidden></p>
+    <section id="recent" class="recent" aria-label="شهرهای اخیر" hidden></section>
+    <ul id="results" class="results" hidden></ul>
+    <section id="current" class="current" hidden>
+      <h2 id="cur-city"></h2>
+      <div class="cur-main">
+        <span id="cur-icon" class="icon" aria-hidden="true"></span>
+        <span id="cur-temp" class="temp" dir="ltr"></span>
+      </div>
+      <p id="cur-desc" class="desc"></p>
+      <dl class="stats">
+        <div><dt>دمای احساسی</dt><dd id="cur-feels"></dd></div>
+        <div><dt>رطوبت</dt><dd id="cur-hum"></dd></div>
+        <div><dt>سرعت باد</dt><dd id="cur-wind"></dd></div>
+      </dl>
+      <p id="cache-note" class="cache-note" hidden></p>
+    </section>
+    <h2 id="forecast-title" class="forecast-title" hidden>پیش‌بینی هفت روز</h2>
+    <section id="forecast" class="forecast" aria-label="پیش‌بینی هفت روز" hidden></section>
+  </main>
+</body>
+</html>
